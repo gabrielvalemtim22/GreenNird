@@ -333,7 +333,7 @@
   :root[data-theme="dark"] body.v3 { --bg: #0a0a0a; --card: #141414; --line: #262626; --muted: #9b9b9b; background: #0a0a0a; }
   :root[data-theme="dark"] body.v3 .glow { opacity: .35; }
   body.v3 aside#side { width: 330px; padding: 22px 16px 16px; background: #0d0d0d; border-right: 1px solid var(--line); }
-  :root:not([data-theme="dark"]) body.v3 aside#side { background: #f7f7f5; }
+  :root:not([data-theme="dark"]) body.v3 aside#side { background: #f7f9ff; }
   body.v3 #new, body.v3 #findBtn, body.v3 #soundBtn, body.v3 .side-top .icon-btn[title="Configurações"] { display: none !important; }
   body.v3 .side-top { padding: 4px 6px 18px; }
   body.v3 .side-top .logo { font-size: 24px; font-weight: 800; gap: 12px; letter-spacing: -.02em; }
@@ -392,7 +392,7 @@
   body.v3 .main:not(.empty) .dock { max-width: 900px; }
   /* painel da direita */
   .v3-right { position: sticky; top: 0; height: 100vh; width: 340px; flex-shrink: 0; overflow-y: auto; padding: 18px 18px 30px; border-left: 1px solid var(--line); background: #0d0d0d; z-index: 4; animation: rpin .35s ease both; }
-  :root:not([data-theme="dark"]) .v3-right { background: #f7f7f5; }
+  :root:not([data-theme="dark"]) .v3-right { background: #f7f9ff; }
   @keyframes rpin { from { opacity: 0; transform: translateX(30px); } }
   body.rp-off .v3-right { display: none; }
   @media (max-width: 1280px) { .v3-right { position: fixed; right: 0; top: 0; box-shadow: -20px 0 60px rgba(0,0,0,.4); } body:not(.rp-forced) .v3-right { } }
@@ -485,12 +485,12 @@
   :root[data-theme="dark"] body.v3 { --bg: #121214; --card: #1e1e21; --line: #26262a; background: #121214; }
   :root[data-theme="dark"] body.v3 .glow { display: none; }
   body.v3 aside#side { width: 300px; padding: 14px 12px 12px; background: #081036 !important; border-right: 1px solid #111b52; }
-  :root:not([data-theme="dark"]) body.v3 aside#side { background: #f5f5f3 !important; }
+  :root:not([data-theme="dark"]) body.v3 aside#side { background: linear-gradient(180deg, #2a52f0 0%, #1f45e6 40%, #1230b8 80%, #0c1f8f 100%) !important; color: #fff; }
   body.v3 .side-top { padding: 0 2px 4px; }
   body.v3 .side-top .logo, body.v3 .side-top #toggle { display: none !important; }
   .v4-top { margin-left: auto; display: flex; gap: 10px; }
   .v4-ib { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: #131e57; color: var(--ink); }
-  :root:not([data-theme="dark"]) .v4-ib { background: #e9e9e6; }
+  :root:not([data-theme="dark"]) .v4-ib { background: #e4e9f8; }
   .v4-ib:hover { background: #1c2a6b; } .v4-ib svg { width: 18px; height: 18px; }
   .v4-me { display: grid; justify-items: center; gap: 6px; margin: 10px auto 18px; color: var(--ink); font-size: 13px; }
   .v4-me b { font-weight: 500; }
@@ -498,14 +498,14 @@
   .v4-me:hover .v4-me-bot { transform: translateY(-3px) scale(1.06); }
   .v4-me-bot i { position: absolute; right: -6px; bottom: -4px; width: 22px; height: 22px; border-radius: 50%; background: var(--lime); color: var(--on-accent, #111); border: 3px solid #081036; font-style: normal; font-size: 10px; display: grid; place-items: center; }
   body.v3 .item { display: flex; align-items: center; gap: 12px; padding: 10px 10px; border-radius: 14px; }
-  body.v3 .item.on { background: #131e57; } :root:not([data-theme="dark"]) body.v3 .item.on { background: #e9e9e6; }
+  body.v3 .item.on { background: #131e57; } :root:not([data-theme="dark"]) body.v3 .item.on { background: #e4e9f8; }
   body.v3 .item > span.v4-ic { flex: 0 0 34px; width: 34px; height: 30px; overflow: visible; }
   .v4-txt { flex: 1; min-width: 0; display: grid; gap: 2px; } .v4-txt b { font-weight: 500; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .v4-txt small { color: var(--muted); font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   body.v3 .user { border-top: 0; padding: 10px 6px 4px; font-size: 14.5px; }
   body.v3 .user .avatar { width: 34px; height: 34px; }
   .v3-gear { width: 38px; height: 38px; border-radius: 50%; background: #131e57; }
-  :root:not([data-theme="dark"]) .v3-gear { background: #e9e9e6; }
+  :root:not([data-theme="dark"]) .v3-gear { background: #e4e9f8; }
   .v3-gear svg { width: 18px !important; height: 18px !important; }
   /* cabeçalho flutuante */
   .v3-head { position: absolute; left: 0; right: 0; top: 0; border: 0; background: transparent; backdrop-filter: none; padding: 12px 18px; pointer-events: none; }
@@ -514,21 +514,21 @@
   .v3-model { gap: 8px; padding: 6px 14px 6px 8px; font-size: 14px; font-weight: 600; background: color-mix(in srgb, var(--bg) 70%, transparent); backdrop-filter: blur(10px); }
   .v3-model .gnbot { width: 24px; height: 22px; } .v3-model > svg.gnbot { width: 24px; }
   .v3-pill { height: 36px; padding: 0 16px; font-size: 14px; background: #131e57; border: 0; }
-  :root:not([data-theme="dark"]) .v3-pill { background: #e9e9e6; }
+  :root:not([data-theme="dark"]) .v3-pill { background: #e4e9f8; }
   .v3-round { width: 36px; height: 36px; }
   body.v3 .main.empty .v3-model { visibility: hidden; }
   /* mensagens em balões */
   body.v3 .thread { padding-top: 70px; max-width: 820px; }
   body.v3 .bot-av { display: none !important; }
   body.v3 .msg.ai .body { background: #1e1e21; border: 0; border-radius: 16px; padding: 14px 18px; max-width: 560px; font-size: 15px; }
-  :root:not([data-theme="dark"]) body.v3 .msg.ai .body { background: #efefec; }
+  :root:not([data-theme="dark"]) body.v3 .msg.ai .body { background: #eef2fc; }
   body.v3 .msg.user { background: var(--lime); color: var(--on-accent, #111); border: 0; border-radius: 18px; padding: 9px 16px; font-size: 15px; font-weight: 500; }
   body.v3 .acts { padding-left: 4px; }
   body.v3 .msg.user { background: var(--lime) !important; color: var(--on-accent, #111) !important; }
   body.v3 .acts button { background: transparent !important; border: 0 !important; color: var(--muted) !important; font-size: 13px; padding: 4px 8px; border-radius: 8px; }
   body.v3 .acts button:hover { background: #131e57 !important; color: var(--ink) !important; }
   :root body.v3 .item.on, :root[data-theme="dark"] body.v3 .item.on { background: #131e57 !important; color: var(--ink) !important; }
-  :root:not([data-theme="dark"]) body.v3 .item.on { background: #e9e9e6 !important; }
+  :root:not([data-theme="dark"]) body.v3 .item.on { background: #e4e9f8 !important; }
   .rp-tabs button.on { box-shadow: none !important; outline: 0 !important; }
   /* barra de mensagem fina */
   body.v3 .main:not(.empty) .composer.v2 { background: #111b52; border: 1px solid #1c2a6b; padding: 5px 6px 5px 8px; box-shadow: none; }
@@ -541,7 +541,7 @@
   body.v3 .main:not(.empty) .hint { display: none; }
   /* painel direito */
   .v3-right { width: 330px; background: #081036 !important; border-left: 1px solid #111b52; padding-top: 14px; }
-  :root:not([data-theme="dark"]) .v3-right { background: #f5f5f3 !important; }
+  :root:not([data-theme="dark"]) .v3-right { background: #f5f7ff !important; }
   .v3-right .rp-x { position: absolute; left: 14px; top: 14px; right: auto; background: #131e57; }
   .rp-av { width: 74px !important; height: 66px !important; border: 0 !important; background: none !important; border-radius: 0 !important; }
   .rp-av .gnbot { animation: bfloat 3.6s ease-in-out infinite; }
@@ -562,7 +562,7 @@
 
   /* ===== v5: cores por tema (claro e escuro), animações do bot ===== */
   :root[data-theme="dark"] { --v-side: #081036; --v-main: #121214; --v-btn: #131e57; --v-btn-h: #1c2a6b; --v-bub: #1e1e21; --v-card: #18181b; --v-comp: #111b52; --v-comp-l: #1c2a6b; --v-line: #111b52; --v-pop: #19191c; }
-  :root:not([data-theme="dark"]) { --v-side: #f7f7f5; --v-main: #ffffff; --v-btn: #ececea; --v-btn-h: #e2e2df; --v-bub: #f1f1ef; --v-card: #ffffff; --v-comp: #ffffff; --v-comp-l: #e3e3df; --v-line: #e8e8e4; --v-pop: #ffffff; }
+  :root:not([data-theme="dark"]) { --v-side: #f7f9ff; --v-main: #ffffff; --v-btn: #ebeffa; --v-btn-h: #e2e2df; --v-bub: #f1f1ef; --v-card: #ffffff; --v-comp: #ffffff; --v-comp-l: #e3e3df; --v-line: #e2e8f7; --v-pop: #ffffff; }
   :root body.v3 { background: var(--v-main) !important; }
   body.v3 .glow, body.v3 .main::before, body.v3 .main::after { display: none !important; }
   :root body.v3 .main { background: var(--v-main); }

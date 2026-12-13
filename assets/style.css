@@ -137,3 +137,37 @@ body { color: var(--ink); }
 :root:not([data-theme="dark"]) .chip.on { background: color-mix(in srgb, var(--lime) 10%, #fff); border-color: color-mix(in srgb, var(--lime) 45%, #fff); color: var(--lime); }
 /* ilustrações antigas em verde ficam azul royal */
 .st-card, .car-card.img, .meta-prev { filter: hue-rotate(156deg) saturate(1.15); }
+
+/* ===== Royal v2: barra lateral azul royal e cards em azul ===== */
+:root:not([data-theme="dark"]) #side {
+  background: linear-gradient(180deg, #2a52f0 0%, #1f45e6 40%, #1230b8 80%, #0c1f8f 100%) !important;
+  border-right: 0 !important; color: #fff; box-shadow: 12px 0 40px -26px rgba(12,31,143,.7);
+}
+:root:not([data-theme="dark"]) #side .logo, :root:not([data-theme="dark"]) #side .icon-btn,
+:root:not([data-theme="dark"]) #side .user, :root:not([data-theme="dark"]) #side .list { color: #fff; }
+:root:not([data-theme="dark"]) #side .icon-btn:hover { background: rgba(255,255,255,.14); }
+:root:not([data-theme="dark"]) #side .icon-btn svg { filter: none; }
+:root:not([data-theme="dark"]) #side .new {
+  background: #fff !important; color: #1f45e6 !important; border: 0 !important; font-weight: 700;
+  box-shadow: 0 14px 30px -14px rgba(0,10,60,.7);
+}
+:root:not([data-theme="dark"]) #side .item { color: rgba(255,255,255,.86); }
+:root:not([data-theme="dark"]) #side .item:hover { background: rgba(255,255,255,.12) !important; }
+:root:not([data-theme="dark"]) #side .item.on { background: #fff !important; color: #1f45e6 !important; }
+:root:not([data-theme="dark"]) #side .user { border-top: 1px solid rgba(255,255,255,.18); }
+:root:not([data-theme="dark"]) #side .avatar { background: #fff; color: #1f45e6; }
+:root:not([data-theme="dark"]) #side .adm { background: rgba(255,255,255,.18) !important; color: #fff !important; }
+:root:not([data-theme="dark"]) #side .pmenu, :root:not([data-theme="dark"]) #side .menu { color: var(--ink); }
+:root:not([data-theme="dark"]) .v3-right { background: #f6f8ff !important; border-left: 1px solid #e3e9f8 !important; }
+:root:not([data-theme="dark"]) .v3-right .rp-card, :root:not([data-theme="dark"]) .v3-right [class*="card"] { box-shadow: 0 10px 24px -20px rgba(12,31,143,.5); border-color: #e3e9f8; }
+/* ilustrações: fundo preto vira azul royal */
+.st-card, .car-card.img { position: relative; overflow: hidden; isolation: isolate; border-color: transparent !important; }
+.st-card::after, .car-card.img::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(145deg, #5a700c, #34420a 60%, #1e2606); mix-blend-mode: screen; } /* vira azul royal depois do hue-rotate */
+.st-card { box-shadow: 0 18px 36px -22px rgba(31,69,230,.8); }
+:root:not([data-theme="dark"]) #side .v4-me { color: #fff !important; }
+:root:not([data-theme="dark"]) #side .gnbot-body { fill: #fff !important; }
+:root:not([data-theme="dark"]) #side .gnbot-eyes { fill: #1f45e6 !important; }
+:root:not([data-theme="dark"]) #side .gnbot-eyes * { fill: #1f45e6 !important; }
+:root:not([data-theme="dark"]) #side .gnbot-body * { fill: #fff !important; }
+:root:not([data-theme="dark"]) #side .icon-btn { background: rgba(255,255,255,.16) !important; color: #fff !important; }

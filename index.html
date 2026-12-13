@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1f45e6">
 <title>GreenNird — Explore novas ideias</title>
 <meta name="description" content="GreenNird: assistente de IA para conversar, pensar e pesquisar.">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
@@ -25,6 +26,25 @@
   .vbtn:hover { transform: scale(1.08); }
   @media (max-width: 640px) { .vbtn, .vbtn svg { width: 48px; height: 48px; } }
   @media (max-width: 640px) { .nav .app, .nav .sep { display: none; } .ctas { gap: 14px; } }
+
+  /* Royal: herói azul royal com branco */
+  body { background: radial-gradient(1100px 650px at 80% -10%, #4f78ff 0%, rgba(79,120,255,0) 60%), radial-gradient(900px 600px at -10% 110%, #0c1f8f 0%, rgba(12,31,143,0) 65%), linear-gradient(160deg, #2a52f0 0%, #1a3bd6 45%, #1230b8 100%) fixed !important; color: #fff; min-height: 100vh; }
+  body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 0; background-image: linear-gradient(rgba(255,255,255,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.07) 1px, transparent 1px); background-size: 56px 56px; -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 35%, #000 20%, transparent 75%); mask-image: radial-gradient(ellipse 70% 60% at 50% 35%, #000 20%, transparent 75%); }
+  .glow { display: none; }
+  header .logo, .nav a { color: #fff; }
+  header .logo img { filter: brightness(0) invert(1); }
+  .nav .sep { background: rgba(255,255,255,.3); }
+  .lang { background: rgba(255,255,255,.14); box-shadow: none; border: 1px solid rgba(255,255,255,.25); }
+  .lang button { color: #fff; }
+  .lang button.on { background: #fff; color: #1f45e6; }
+  .spark::before { border-top-color: #fff; filter: drop-shadow(0 -4px 12px rgba(255,255,255,.7)); }
+  .spark svg path { fill: #fff; }
+  .spark svg { filter: drop-shadow(0 0 14px rgba(255,255,255,.9)); }
+  h1 { color: #fff; text-shadow: 0 14px 50px rgba(8,22,107,.45); }
+  .composer { background: #fff !important; border: 0 !important; box-shadow: 0 40px 80px -30px rgba(8,22,107,.85), 0 0 0 6px rgba(255,255,255,.14) !important; color: #0b1640; }
+  .ctas .btn-lime { background: #fff !important; color: #1f45e6 !important; box-shadow: 0 20px 44px -18px rgba(8,22,107,.9) !important; }
+  .ctas .btn-white { background: rgba(255,255,255,.12) !important; color: #fff !important; border: 1px solid rgba(255,255,255,.35) !important; box-shadow: none !important; backdrop-filter: blur(8px); }
+  .ctas .btn-white:hover { background: rgba(255,255,255,.2) !important; }
 </style>
 </head>
 <body>
