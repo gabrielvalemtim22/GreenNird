@@ -97,8 +97,8 @@ function renderSide() {
 
 function renderHome() {
   const c = document.getElementById('content');
-  c.innerHTML = `<div class="hero"><div class="spark"><svg viewBox="0 0 24 24"><path fill="#d4ff00" d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></div>
-    <svg class="cal" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3.5"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="m8.5 15 2.3 2.3 4.7-4.6" stroke="#9bd400" stroke-width="2.4"/></svg>
+  c.innerHTML = `<div class="hero"><div class="spark"><svg viewBox="0 0 24 24"><path fill="#1f45e6" d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></div>
+    <svg class="cal" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3.5"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="m8.5 15 2.3 2.3 4.7-4.6" stroke="#1230b8" stroke-width="2.4"/></svg>
     <h1>Agende uma tarefa</h1><p>A GreenNird cuida das suas tarefas no momento certo.</p></div>
     <div class="cards">${TEMPLATES.map((t, k) => `<button class="tcard" data-k="${k}"><span class="ic">${t.icon}</span><span><h3>${t.title}</h3><p>${t.desc}</p></span></button>`).join('')}</div>
     <div class="note">ℹ️ As tarefas rodam enquanto o GreenNird estiver aberto em alguma aba (chat ou esta página). Para receber avisos mesmo com o site fechado, ative as notificações e deixe uma aba aberta — a execução 24h na nuvem chega numa próxima versão.</div>`;

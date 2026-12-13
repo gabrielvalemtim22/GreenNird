@@ -51,7 +51,7 @@
     for (let i = 0; i < n; i++) {
       const p = document.createElement('i');
       const ang = Math.random() * Math.PI * 2, dist = 40 + Math.random() * 70;
-      p.style.cssText = `position:fixed;left:${cx}px;top:${cy}px;width:${4 + Math.random() * 6}px;height:${4 + Math.random() * 6}px;border-radius:${Math.random() > .5 ? '50%' : '2px'};background:${['#d4ff00', '#b8f000', '#111', '#eaff8a'][i % 4]};pointer-events:none;z-index:9999;transition:transform .7s cubic-bezier(.2,.8,.3,1),opacity .7s;`;
+      p.style.cssText = `position:fixed;left:${cx}px;top:${cy}px;width:${4 + Math.random() * 6}px;height:${4 + Math.random() * 6}px;border-radius:${Math.random() > .5 ? '50%' : '2px'};background:${['#1f45e6', '#b8f000', '#111', '#eaff8a'][i % 4]};pointer-events:none;z-index:9999;transition:transform .7s cubic-bezier(.2,.8,.3,1),opacity .7s;`;
       document.body.appendChild(p);
       requestAnimationFrame(() => {
         p.style.transform = `translate(${Math.cos(ang) * dist}px,${Math.sin(ang) * dist}px) rotate(${Math.random() * 360}deg)`;
